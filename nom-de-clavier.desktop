@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Nom de Clavier
+Comment=Generate usernames
+Exec=/home/arithmetica/repos/nom-de-clavier/run-gui.sh
+Path=/home/arithmetica/repos/nom-de-clavier
+Terminal=false
+Categories=Utility;
+StartupNotify=true

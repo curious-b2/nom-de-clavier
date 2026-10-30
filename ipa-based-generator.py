@@ -206,6 +206,13 @@ def make_username(syl_count=2):
     score = ease_of_pronunciation(word)   # reuse the function from earlier
     return word, score
 
+
+def rank_usernames(count=5, sample=20, min_syl=2, max_syl=5):
+    """Keep the easiest `count` names from `sample` candidates."""
+    syllables = range(min_syl, max_syl + 1)
+    candidates = [make_username(random.choice(syllables)) for _ in range(sample)]
+    return sorted(candidates, key=lambda item: -item[1])[:count]
+
+
 if __name__ == "__main__":
-    candidates = sorted([make_username(2) for _ in range(20)], key=lambda x: -x[1])[:5]
-    print(candidates)
+    print(rank_usernames())

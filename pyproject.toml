@@ -14,3 +14,9 @@ dependencies = [
     "regex",
     "PyYAML",
 ]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
